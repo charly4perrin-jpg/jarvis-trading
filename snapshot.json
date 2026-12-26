@@ -1,0 +1,831 @@
+{
+ "genere_le": "2026-12-26T17:25:38+00:00",
+ "avertissement": "Projet personnel en argent fictif (paper trading). Aucun ordre réel. Pas un conseil en investissement.",
+ "dernier_evenement": "2026-12-26T00:01:48",
+ "journal": {
+  "evenements": 8404,
+  "empreinte_finale": "c03e8bd5fa6febeb"
+ },
+ "portefeuilles": [
+  {
+   "plateforme": "bitvavo",
+   "capital": 3000.0,
+   "depart": 3000.0,
+   "rendement_net": 0.0,
+   "frais": 0,
+   "trades": 0,
+   "gagnants": 0,
+   "perte_max": 0.0,
+   "sharpe": null
+  },
+  {
+   "plateforme": "kraken",
+   "capital": 1000.0,
+   "depart": 1000.0,
+   "rendement_net": 0.0,
+   "frais": 0,
+   "trades": 0,
+   "gagnants": 0,
+   "perte_max": 0.0,
+   "sharpe": null
+  }
+ ],
+ "shadow": "Performance nette : bitvavo 3 000,00 € (+0.00%), 0 trade(s), frais 0,00 € ; kraken 1 000,00 € (+0.00%), 0 trade(s), frais 0,00 €. Shadow : référence passive bitvavo +1.60% ; référence passive kraken +1.61%.",
+ "regimes": {
+  "BTC/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:00"
+  },
+  "XRP/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "ETH/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "SOL/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "HYPE/EUR": {
+   "tendance": "sans tendance",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-23T14:38"
+  },
+  "ADA/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "NEAR/EUR": {
+   "tendance": "sans tendance",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-23T14:38"
+  },
+  "SUI/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-22T11:08"
+  },
+  "TAO/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-22T11:08"
+  },
+  "PEPE/EUR": {
+   "tendance": "sans tendance",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-16T00:23"
+  },
+  "QNT/EUR": {
+   "tendance": "haussier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-11-25T00:18"
+  },
+  "TRUMP/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-04T00:00"
+  },
+  "HBAR/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-07T00:00"
+  },
+  "ENA/EUR": {
+   "tendance": "sans tendance",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-09T00:23"
+  },
+  "ALGO/EUR": {
+   "tendance": "sans tendance",
+   "volatilite": "haute",
+   "choc": false,
+   "le": "2026-12-13T00:00"
+  },
+  "ONDO/EUR": {
+   "tendance": "baissier",
+   "volatilite": "haute",
+   "choc": false,
+   "le": "2026-12-23T14:38"
+  },
+  "WLD/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-23T00:00"
+  },
+  "LINK/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "DOGE/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  },
+  "LTC/EUR": {
+   "tendance": "baissier",
+   "volatilite": "normale",
+   "choc": false,
+   "le": "2026-12-26T00:01"
+  }
+ },
+ "plateformes": {
+  "bitvavo": {
+   "etat": "ok",
+   "latence_ms": 922.7128,
+   "le": "2026-12-26T00:00"
+  },
+  "kraken": {
+   "etat": "ok",
+   "latence_ms": 1720.048,
+   "le": "2026-12-26T00:01"
+  }
+ },
+ "activite_24h": {
+  "Coordinateur": 32,
+  "Plateformes": 16,
+  "Marché": 16,
+  "Régime": 16,
+  "Portefeuille": 16,
+  "Stratégie": 16,
+  "Audit": 16,
+  "Actualités": 2,
+  "Performance": 1,
+  "Arbitrage": 1,
+  "Apprentissage": 1
+ },
+ "semaine": {
+  "cycles": 308,
+  "signaux": 0,
+  "propositions": 0,
+  "executions": 0,
+  "arrets_urgence": 0,
+  "refus_par_agent": {}
+ },
+ "fil": [
+  {
+   "le": "2026-12-25T10:45:39",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime ADA/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-25T10:45:39",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : bougie déjà analysée, rien de nouveau."
+  },
+  {
+   "le": "2026-12-25T10:45:42",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1894 ms en moyenne."
+  },
+  {
+   "le": "2026-12-25T10:45:46",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LINK/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-25T10:45:46",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : bougie déjà analysée, rien de nouveau."
+  },
+  {
+   "le": "2026-12-25T10:45:49",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1912 ms en moyenne."
+  },
+  {
+   "le": "2026-12-25T10:45:53",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime DOGE/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-25T10:45:53",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : bougie déjà analysée, rien de nouveau."
+  },
+  {
+   "le": "2026-12-25T10:45:56",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1913 ms en moyenne."
+  },
+  {
+   "le": "2026-12-25T10:46:00",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LTC/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-25T10:46:00",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : bougie déjà analysée, rien de nouveau."
+  },
+  {
+   "le": "2026-12-25T10:46:00",
+   "de": "Performance",
+   "vers": "Coordinateur",
+   "type": "performance.report",
+   "etat": "ok",
+   "message": "Performance nette : bitvavo 3 000,00 € (+0.00%), 0 trade(s), frais 0,00 € ; kraken 1 000,00 € (+0.00%), 0 trade(s), frais 0,00 €. Shadow : référence passive bitvavo +1.13% ; référence passive kraken +1.16%."
+  },
+  {
+   "le": "2026-12-25T10:46:27",
+   "de": "Arbitrage",
+   "vers": "Coordinateur",
+   "type": "arbitrage.scan",
+   "etat": "ok",
+   "message": "Arbitrage (théorique, aucun transfert) : ADA/EUR : acheter sur kraken, vendre sur bitvavo, écart brut -4.0 pb, net -109.0 pb après frais — non exploitable (écart inférieur aux frais et au glissement) ; BTC/EUR : acheter sur kraken, vendre sur bitvavo, écart brut +0.0 pb, net -105"
+  },
+  {
+   "le": "2026-12-26T00:00:20",
+   "de": "Actualités",
+   "vers": "Plateformes",
+   "type": "news.update",
+   "etat": "ok",
+   "message": "Actualités vérifiées (pages d'état officielles) : bitvavo : Major System Outage, 3 avis officiel(s), dont 3 concernant le trading ou un actif suivi ; kraken : Partially Degraded Service, 9 avis officiel(s), dont 8 concernant le trading ou un actif suivi. Aucune interprétation par"
+  },
+  {
+   "le": "2026-12-26T00:00:23",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1152 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:24",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime BTC/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:24",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:24",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:27",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1111 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:28",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime ETH/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:28",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:28",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:31",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1071 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:32",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime SOL/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:32",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:32",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:35",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1019 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:38",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime XRP/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:38",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:38",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:41",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1044 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:41",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime ADA/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:41",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:41",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:44",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 1000 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:45",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LINK/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:45",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:45",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:48",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 956 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:49",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime DOGE/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:49",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:49",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:52",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "bitvavo répond normalement, 923 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:53",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LTC/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:53",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:53",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:53",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1973 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:00:56",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime BTC/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:00:56",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:00:56",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:00:59",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1935 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:01",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime ETH/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:01",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:01",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:04",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1887 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:07",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime SOL/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:07",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:07",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:10",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1844 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:12",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime XRP/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:12",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:12",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:15",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1807 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:18",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime ADA/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:18",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:18",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:21",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1774 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:23",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LINK/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:23",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:23",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:26",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1746 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:29",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime DOGE/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:29",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:29",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:32",
+   "de": "Plateformes",
+   "vers": "Coordinateur",
+   "type": "exchange.status",
+   "etat": "ok",
+   "message": "kraken répond normalement, 1720 ms en moyenne."
+  },
+  {
+   "le": "2026-12-26T00:01:35",
+   "de": "Régime",
+   "vers": "Stratégie",
+   "type": "regime.detected",
+   "etat": "ok",
+   "message": "Régime LTC/EUR : tendance baissière, volatilité normale ; Markov : indéterminé."
+  },
+  {
+   "le": "2026-12-26T00:01:35",
+   "de": "Stratégie",
+   "vers": "Coordinateur",
+   "type": "strategy.no_signal",
+   "etat": "ok",
+   "message": "Aucun signal (expansion de volume) : pas de bougie haussière à volume inhabituel."
+  },
+  {
+   "le": "2026-12-26T00:01:35",
+   "de": "Coordinateur",
+   "vers": "Audit",
+   "type": "cycle.end",
+   "etat": "ok",
+   "message": "Cycle terminé : aucun signal, aucun ordre."
+  },
+  {
+   "le": "2026-12-26T00:01:35",
+   "de": "Performance",
+   "vers": "Coordinateur",
+   "type": "performance.report",
+   "etat": "ok",
+   "message": "Performance nette : bitvavo 3 000,00 € (+0.00%), 0 trade(s), frais 0,00 € ; kraken 1 000,00 € (+0.00%), 0 trade(s), frais 0,00 €. Shadow : référence passive bitvavo +1.60% ; référence passive kraken +1.61%."
+  },
+  {
+   "le": "2026-12-26T00:01:48",
+   "de": "Arbitrage",
+   "vers": "Coordinateur",
+   "type": "arbitrage.scan",
+   "etat": "ok",
+   "message": "Arbitrage (théorique, aucun transfert) : ADA/EUR : acheter sur kraken, vendre sur bitvavo, écart brut +0.2 pb, net -104.8 pb après frais — non exploitable (écart inférieur aux frais et au glissement) ; BTC/EUR : acheter sur kraken, vendre sur bitvavo, écart brut -0.2 pb, net -105"
+  }
+ ]
+}
